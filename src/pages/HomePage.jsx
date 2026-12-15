@@ -7,7 +7,7 @@ import Reveal from '../components/Reveal'
 import { ContactIcon } from '../components/Icons'
 import { t } from '../i18n'
 
-const icpNumber = import.meta.env.VITE_ICP_NUMBER?.trim()
+const icpNumber = import.meta.env.VITE_ICP_NUMBER?.trim() ?? '豫ICP备2026032132号-1'
 
 export default function HomePage() {
   const [mounted, setMounted] = useState(false)
